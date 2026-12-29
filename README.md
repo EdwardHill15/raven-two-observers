@@ -6,6 +6,11 @@ Film online: https://edwardhill15.github.io/raven-two-observers/
 
 Edward F. Hillenaar (ORCID [0000-0001-7369-1242](https://orcid.org/0000-0001-7369-1242)). Third companion film to the doctoral thesis *The Resonating Self*. It follows *The Flight of the Raven* ([10.5281/zenodo.25693690](https://doi.org/10.5281/zenodo.25693690)) and *The Raven Remembered* ([10.5281/zenodo.25717942](https://doi.org/10.5281/zenodo.25717942)).
 
+The film and programme: [10.5281/zenodo.25750647](https://doi.org/10.5281/zenodo.25750647). They belong to two working papers:
+
+- *From the Thickness of Percepts to the Relativity of Duration*, [10.5281/zenodo.25750684](https://doi.org/10.5281/zenodo.25750684), [web edition](https://the-resonating-self.netlify.app/two-observers/)
+- *A Change of Grain, Not a Loss of World*, [10.5281/zenodo.25750727](https://doi.org/10.5281/zenodo.25750727), [web edition](https://the-resonating-self.netlify.app/change-of-grain/)
+
 ![Four moments from the film](figures/figure_two_observers.jpg)
 
 One raven flies from left to right for 20 seconds. Two observers stand side by side and look at it. For one the flight becomes 326 percepts, for the other 167. The film compares them by the clock, percept by percept, and with each of them as the measure. The counts are then put into the Lorentz transformation.
